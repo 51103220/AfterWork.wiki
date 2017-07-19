@@ -37,7 +37,7 @@ Another suggested solution is SocketAsyncEventArgs (refer: https://www.codeproje
 
 This project is developed in Service Stack using concurrent model HttpListener Self-Host (http://docs.servicestack.net/concurrency-model#httplistener-self-host-appselfhostbase, thereby it uses SmartThreadPool(http://www.codeproject.com/Articles/7933/Smart-Thread-Pool)
 
-For testing, start the server and use Jmeter to silmulate concurrent POST requests to endpoint localhost:8088/hello (with payload {"Name": "some value"})
+For testing, start the server and use Jmeter to silmulate concurrent POST requests to endpoint localhost:8088/hello (with JSON object payload like {"Name": "some value"})
 
 ***
 
