@@ -23,11 +23,13 @@
 
  **b. Giả sử mỗi message phía server cần n seconds để xử lý (sleep n=15s trong mỗi thread pool), với việc push msg liên tục Client có gây ra nghẽn tại phía server không? Nếu có hãy turning Server để không bị nghẽn.**
 
-=> Start server in project AsyncServer. Use project AsyncClient to silmualte concurrent requests to server (1000 requests will be sent silmultaneously).
+=> The solution is implemented in project AsyncServer and AsyncClient.
+
+For testing, start server in project AsyncServer. Use project AsyncClient to silmualte concurrent requests to server (1000 requests will be sent silmultaneously).
 
 The solution uses SermarphoreSlim to restrict number of cocurrent requets to N.
 
-Another suggested solution is SocketAsyncEventArgs (refer: https://www.codeproject.com/Articles/83102/C-SocketAsyncEventArgs-High-Performance-Socket-Cod)
+Another suggested solution is SocketAsyncEventArgs (refer https://www.codeproject.com/Articles/83102/C-SocketAsyncEventArgs-High-Performance-Socket-Cod)
 
 ***
 
