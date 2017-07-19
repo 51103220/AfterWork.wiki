@@ -14,7 +14,7 @@
 
  **c. Danh sách trên nên được tổ chức/cấu trúc dữ liệu như thế nào là phù hợp?_**
 
- **d. Ưu và nhược điểm của Third party Queue (MSMQ, Ratbit MQ, WSMQ…) và queue object (trong NNLT C#/Java)? Khi nào sử dụng Third party queue/Queue object?
+ **d. Ưu và nhược điểm của Third party Queue (MSMQ, Ratbit MQ, WSMQ…) và queue object (trong NNLT C#/Java)? Khi nào sử dụng Third party queue/Queue object?**
 
 ***
  
