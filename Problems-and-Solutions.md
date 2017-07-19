@@ -33,6 +33,12 @@ Another suggested solution is SocketAsyncEventArgs (refer: https://www.codeproje
 
 ### 5. Tương tự như câu 4 nhưng xây dựng trên nền tảng API Webservice (ServiceStack)
 
+=> The solution is implemented in project CoolWebService. 
+
+This project is developed in Service Stack using concurrent model HttpListener Self-Host (http://docs.servicestack.net/concurrency-model#httplistener-self-host-appselfhostbase, thereby it uses SmartThreadPool(http://www.codeproject.com/Articles/7933/Smart-Thread-Pool)
+
+To test, start the server and use Jmeter to silmulate concurrent POST requests to endpoint localhost:8088/hello
+
 ***
 
 ### 6. Ưu và nhược điểm của Socket vs API Webservice? Khi nào sử dụng Socket/API Webservice?
