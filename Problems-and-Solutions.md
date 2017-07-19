@@ -9,5 +9,6 @@
 ### 4. Một hệ thống gồm các Clients và 1 Server. Clients gửi rất nhiều message/s (có cấu trúc định sẵn) tới Server, Server xử lý xong và trả về 1 message tương ứng.
 ###  		a. Hãy thiết kế và xây dựng 1 hệ thống trên nền tảng socket (yêu cầu hiện thực thread pool n = 4 trên Server). Push message liên tục (>1000 msg/sec trong vòng > 10 phút) từ các Clients đến cùng 1 port của Server và ghi nhận thông qua Log file: tổng số message gửi đi có bằng SL message nhận về? Kết quả mong đợi: SL msg gửi và nhận bằng nhau, Server: CPU chiếm < ?% và Memory usage không tăng liên tục và ổn định (ghi nhận con số khi memory ổn định): cpu & memory usage. Tăng giảm số lượng thread pool và re-test xem khả năng đáp ứng của Server.
 ###  		b. Giả sử mỗi message phía server cần n seconds để xử lý (sleep n=15s trong mỗi thread pool), với việc push msg liên tục Client có gây ra nghẽn tại phía server không? Nếu có hãy turning Server để không bị nghẽn.
+=> Start server in project AsyncServer. Use project AsyncClient to silmualte concurrent requests to server (1000 requests will be sent silmultaneously)
 ### 5. Tương tự như câu 4 nhưng xây dựng trên nền tảng API Webservice (ServiceSta
 ### 6. Ưu và nhược điểm của Socket vs API Webservice? Khi nào sử dụng Socket/API Webservice?
