@@ -1,6 +1,8 @@
 ### 1. Theo bạn 1 chương trình/process khi được thực thi trên 1 CPU có 04 core, 8 thread vật lý thì có tối thiểu bao nhiêu threads được sinh ra? (0, 1, 2, 3, 4…?)
  => 1
 
+At a moment, only one thread per one processor executes.
+
 ***
 
 ### 2. Cho 1 danh sách (ArrayList, List, Dictionary, Hash…) 100.000 phần tử. Hãy viết 1 chương trình có 3 threads chạy liên tục (loop): Thread 1: Add liên tục vào danh sách, Thread 2: Remove 1 phần tử bất kỳ của danh sách, Thread 3: duyệt danh sách để tìm các phần tử có field  ID là 1 số ngẫu nhiên để loại bỏ ra khỏi danh sách. Kết quả mong muốn: ứng dụng không bị deadlock hoặc gây ra exception do có sự thay đổi của danh sách.
