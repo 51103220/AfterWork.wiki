@@ -45,4 +45,19 @@ For testing, start the server and use Jmeter to silmulate concurrent POST reques
 
 ### 6. Ưu và nhược điểm của Socket vs API Webservice? Khi nào sử dụng Socket/API Webservice?
 
+- Socket
+
+Advantages: flexible, bidirection
+
+Disadvantages: Need to have mechanism to handle TCP message:
+
+Prefix every message with an integer that tells the length of the message.
+All messages be fixed length. And both client and server must know the length before the message is sent.
+Append every message with a delimiter to show where it ends. And both client and server must know what the delimiter is before the message is sent.
+
+- Webservice:
+
+Advantages: Reusability, interoperability 
+
+Disadvantages: stateless => need to handle session. Poor performance
 ***
